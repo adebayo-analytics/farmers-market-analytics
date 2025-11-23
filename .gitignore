@@ -1,0 +1,16 @@
+# System files
+.DS_Store
+
+# Editors
+*.swp
+*.swo
+
+# Python env (future-proof) 
+__pycache__/
+*.pyc
+.env
+.venv/
+
+# MySQL credentials
+*.cnf
+my.cnf
